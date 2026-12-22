@@ -1,97 +1,21 @@
-👋 Hi, I'm Boniface Macharia (@leonnebonnie)
+# Boniface Macharia
 
- Data Operations Analyst | Machine Learning Engineer | Python Developer
-Results-driven Data Analyst with 3+ years of experience building enterprise-scale data pipelines and automation solutions that deliver measurable business impact. Currently transforming data operations at M-KOPA across 4 African markets.
- What I Do
+I work in finance and data in Nairobi, Kenya. I lead reconciliation at TalkRemit Group, and I build tools that compare payment records and flag what doesn't match.
 
- Data Engineering: Building scalable data pipelines using dbt, Azure SQL, and Databricks processing millions of daily transactions
- Machine Learning: Developing forecasting models with 89% accuracy for business planning and decision-making
- Automation: Engineering Python solutions that reduce processing time by 67-80% while maintaining zero data loss
- Data Visualization: Migrating stakeholders from Excel to modern BI platforms (Looker, Tableau, Power BI)
- Analytics: Conducting advanced SQL analysis to uncover key business drivers and strategic insights
+**Portfolio:** [leonnebonnie.github.io](https://leonnebonnie.github.io)
 
-Technical Stack
-Languages & Frameworks
+## What I work on
 
-Python (Pandas, NumPy, Scikit-learn, TensorFlow, Keras, Matplotlib, Seaborn)
-SQL (Azure SQL Server, Query Optimization, Database Design)
-JavaScript, C++
+- **Reconciliation and controls:** matching transactions across payment partners, banks and internal records, and following up the exceptions
+- **Data pipelines and reporting:** SQL, Python, dbt and Airflow, with dashboards in Looker, Power BI and Tableau
+- **Forecasting and finance models:** machine learning forecasts, and profit and loss models
 
-Data Engineering & Cloud
+## Before this
 
-dbt (Data Build Tool), Apache Airflow, ETL/ELT workflows
-Microsoft Azure (SQL Database, Data Factory), Databricks
-Docker, Git/GitHub
+At M-KOPA (2022 to 2025) I automated M-Pesa statement processing, which cut the daily work from 3 hours to 1. I also built data pipelines across Kenya, Uganda, Ghana and Nigeria.
 
-Business Intelligence
+I teach Python, SQL and machine learning part-time at Tech Africa Data Analytics Center.
 
-Looker, Tableau, Microsoft Power BI
-Advanced visualization with Python libraries
+## Get in touch
 
-Machine Learning
-
-Predictive Modeling, Time Series Forecasting, Regression, Classification
-Statistical Analysis, A/B Testing, Hypothesis Testing
-Model Evaluation & Hyperparameter Tuning
-
- Key Achievements
-
- Reduced M-Pesa statement processing time by 80% (5 hours → 1 hour)
- Improved ML forecast accuracy from negative to 89% R² across 4 markets
- Decreased report generation time by 70% through dashboard automation
- Processing millions of transactions daily with zero data loss
- Trained 50+ students in data science and machine learning
-
- Featured Projects
-Vehicle Purchase Prediction Model
-
-Hybrid ML model combining linear regression and ANNs
-85% prediction accuracy on 10,000+ customer records
-Built with TensorFlow and Keras
-
-Telesales Forecasting System
-
-Machine learning models for lead volume prediction
-Scenario planning framework for what-if analysis
-Enables data-driven budgetary planning
-
-Data Pipeline Automation
-
-End-to-end dbt pipelines on Azure SQL
-Automated reporting reducing manual work by 67%
-Cross-market analytics for Kenya, Uganda, Ghana, Nigeria
-
- Education & Training
-Bachelor of Science in Mathematics | The Technical University of Kenya (2018-2022)
-Professional Certification in Data Science | African Centre for Data Science and Analytics (2020-2021)
-Current Focus
-Working at M-KOPA, where I'm:
-
-Architecting enterprise data solutions across African markets
-Building ML models for business forecasting and planning
-Leading data modernization initiatives
-Developing automation solutions for operational efficiency
-
- Interests
-I'm passionate about:
-
- Machine Learning & Deep Learning
-Data Visualization & Storytelling
- Process Automation
- Business Intelligence Solutions
- Training & Mentoring aspiring data professionals
-
- Let's Collaborate
-I'm looking to collaborate on:
-
-Machine learning and predictive modeling projects
-Data pipeline and ETL solutions
-Business intelligence dashboards
-Software development with a data focus
-Game development and web design projects
-
- How to Reach Me
-
-📧 Email: machariaboniface102@gmail.com
-📍 Location: Nairobi, Kenya
-💼 LinkedIn: Connect with me: www.linkedin.com/in/machariabonifacekaranja
+[machariaboniface102@gmail.com](mailto:machariaboniface102@gmail.com) or [LinkedIn](https://www.linkedin.com/in/machariabonifacekaranja/)
