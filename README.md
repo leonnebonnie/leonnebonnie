@@ -18,7 +18,7 @@ I work in finance and data in Nairobi, Kenya. I lead reconciliation at TalkRemit
 
 At M-KOPA (2022 to 2025) I automated M-Pesa statement processing, which cut the daily work from 3 hours to 1. I also built data pipelines across Kenya, Uganda, Ghana and Nigeria.
 
-I teach Python, SQL and machine learning part-time at Tech Africa Data Analytics Center.
+I am studying for an MSc in Data Science at the University of East London.
 
 ## Get in touch
 
